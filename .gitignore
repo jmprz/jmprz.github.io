@@ -10,6 +10,13 @@
 
 # production
 /build
+/dist
+/.tools
+/artifacts
+# Resume and certificate documents belong on Google Drive, not in this repository.
+/public/resume/
+/public/certificates/
+*.pdf
 
 # misc
 .DS_Store

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F8FAEF" />
+    <title>John Matthew Perez | Full-Stack Web Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of John Matthew Perez, a Computer Science student and Full-Stack Web Developer specializing in institutional systems, responsive web applications, and database-driven solutions."
+    />
+    <link rel="canonical" href="https://jmprz.github.io/" />
+    <meta
+      property="og:title"
+      content="John Matthew Perez | Full-Stack Web Developer"
+    />
+    <meta
+      property="og:description"
+      content="Practical, scalable, and user-centered software. Explore my projects, experience, and technical skills."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jmprz.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;450;500;550;600;650;700;750&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (() => {
+        let theme = "system";
+        try {
+          theme = localStorage.getItem("portfolio-theme") || "system";
+        } catch {}
+        document.documentElement.dataset.theme =
+          theme === "dark" ||
+          (theme !== "light" &&
+            matchMedia("(prefers-color-scheme: dark)").matches)
+            ? "dark"
+            : "light";
+        document.documentElement.style.colorScheme =
+          document.documentElement.dataset.theme;
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript
+      >Please enable JavaScript to explore this portfolio. Contact John at
+      johnmatthewprz@gmail.com.</noscript
+    >
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
