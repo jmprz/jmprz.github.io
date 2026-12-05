@@ -3,7 +3,7 @@ export function Footer() {
   return (
     <footer className="section-shell footer">
       <a className="wordmark" href="#home" aria-label="John Matthew Perez home">
-        jmp<span>.</span>
+        jmprz<span>.</span>
       </a>
       <p>
         © {new Date().getFullYear()} John Matthew Perez. Built with care & a

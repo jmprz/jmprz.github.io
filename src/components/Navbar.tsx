@@ -48,7 +48,7 @@ export function Navbar() {
           href="#home"
           aria-label="John Matthew Perez home"
         >
-          jmp<span>.</span>
+          jmprz<span>.</span>
         </a>
         <nav
           aria-label="Main navigation"
